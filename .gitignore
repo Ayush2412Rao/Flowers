@@ -12,3 +12,5 @@ Thumbs.db
 /*.png
 /*.mp3
 public/assets/photos/extra/
+public/assets/audio/our-song.mp3
+public/assets/textures/sunset_1k.hdr
