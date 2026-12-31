@@ -1,0 +1,14 @@
+node_modules
+dist
+.vercel
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+
+# Keep unused original media out of git pack (active assets are in public/assets/)
+/*.jpg
+/*.png
+/*.mp3
+public/assets/photos/extra/
